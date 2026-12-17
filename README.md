@@ -23,7 +23,7 @@ It covers the full lifecycle of an embedded product from requirements to documen
 | 4 verify | `skills/04-verify` | `verify` ✅ (static + unit test + measure) → `code-review`; `log-analyze` ✅ (call anytime) + `hw-test` ✅ (on-hardware verification) |
 | 5 review | `skills/05-review` | `code-review` ✅ (two axes: standard + spec, back-fills the traceability matrix) |
 | 6 docs | `skills/06-docs` | `docs` ✅ (datasheet summary / register manual / module notes) |
-| tools | `skills/tools` | `newbie` ✅ + `cn_trans` ✅ + `git-commit` ✅ + `measure` ✅ + `build-flash` ✅ + `protocol-tools` ✅ |
+| tools | `skills/tools` | `newbie` ✅ + `cn_trans` ✅ + `git-commit` ✅ + `measure` ✅ + `build-flash` ✅ + `protocol-tools` ✅ + `examiner` ✅ + `rude` ✅ |
 
 **Normal flow**: `interrogate → spec → design → senior-en (review design) → driver-dev / app-logic → verify → code-review → docs`. Before `verify`, `senior-en` may offer to review the code; `log-analyze` and the other tool skills are called anytime and are not part of the normal flow.
 

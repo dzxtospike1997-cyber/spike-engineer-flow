@@ -35,6 +35,7 @@ Ask the engineer, concisely and one question at a time, what they want to do rig
 | Want a code-design review before verify | `senior-en` (code review) |
 | Have captured logs / waveforms, want to find a bug or verify logic | `log-analyze` |
 | Want a code review | `code-review` |
+| Want a self-coach that stops you half-assing the work | `rude` |
 | Want to test whether you actually understand the design or code | `examiner` |
 | Want to write docs | `docs` |
 | Want to commit | `git-commit` |

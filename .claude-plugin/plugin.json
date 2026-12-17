@@ -38,6 +38,7 @@
     "./skills/tools/measure",
     "./skills/tools/build-flash",
     "./skills/tools/protocol-tools",
-    "./skills/tools/examiner"
+    "./skills/tools/examiner",
+    "./skills/tools/rude"
   ]
 }
